@@ -57,35 +57,22 @@ export class Renderer {
     for (const m of rt.manifest.monitors) {
       if (!rt.monitorVisible.get(m.name)) continue;
       const value = str(rt.vars[m.name] ?? '');
+      const label = m.name.charAt(0).toUpperCase() + m.name.slice(1);
+      const text = `${label}: ${value}`;
+
+      // Plain text HUD: preserve each monitor's original position and live value,
+      // but remove Scratch-style label and value backgrounds.
       ctx.save();
-      ctx.font = `bold 12px ${SANS}`;
+      ctx.font = `bold 13px ${SANS}`;
       ctx.textBaseline = 'middle';
-      if (m.mode === 'large') {
-        const w = Math.max(40, ctx.measureText(value).width + 12);
-        this.rounded(m.x, m.y, w, 22, 3, '#ff8c1a', 'rgba(0,0,0,.15)');
-        ctx.fillStyle = '#fff';
-        ctx.fillText(value, m.x + 6, m.y + 12);
-      } else {
-        const lw = ctx.measureText(m.name).width;
-        const vw = Math.max(40, ctx.measureText(value).width + 12);
-        this.rounded(m.x, m.y, lw + vw + 18, 22, 3, '#e6f0ff', 'rgba(0,0,0,.15)');
-        ctx.fillStyle = '#575e75';
-        ctx.fillText(m.name, m.x + 6, m.y + 12);
-        this.rounded(m.x + lw + 12, m.y + 3, vw, 16, 3, '#ff8c1a', null);
-        ctx.fillStyle = '#fff';
-        ctx.fillText(value, m.x + lw + 18, m.y + 12);
-      }
+      ctx.lineJoin = 'round';
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = 'rgba(0, 0, 0, 0.72)';
+      ctx.fillStyle = '#fff';
+      ctx.strokeText(text, m.x + 2, m.y + 11);
+      ctx.fillText(text, m.x + 2, m.y + 11);
       ctx.restore();
     }
-  }
-
-  private rounded(x: number, y: number, w: number, h: number, r: number, fill: string, stroke: string | null) {
-    const { ctx } = this;
-    ctx.beginPath();
-    ctx.roundRect(x, y, w, h, r);
-    ctx.fillStyle = fill;
-    ctx.fill();
-    if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 1; ctx.stroke(); }
   }
 
   private drawBubble(t: Target) {
