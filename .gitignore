@@ -1,0 +1,4 @@
+node_modules
+dist
+# the original .sb3 contains the Scratch version's fake-database test data (usernames, chat); keep it local
+source/

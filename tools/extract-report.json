@@ -1,0 +1,639 @@
+{
+  "targets": 105,
+  "scripts": 466,
+  "blocks": 2542,
+  "orphanBlocks": 161,
+  "orphanStacks": [
+    {
+      "target": "Sprite1",
+      "first": "event_broadcast",
+      "blocks": 1
+    },
+    {
+      "target": "Sprite1",
+      "first": "data_changevariableby",
+      "blocks": 4
+    },
+    {
+      "target": "Sprite1",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "Sprite1",
+      "first": "data_setvariableto",
+      "blocks": 4
+    },
+    {
+      "target": "Sprite1",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "SHOP_01",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "SHOP_01",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "SHOPMENU_01",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "SHOPMENU_01",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "SHOPMENU_01",
+      "first": "looks_switchcostumeto",
+      "blocks": 1
+    },
+    {
+      "target": "SHOP_01_BTN1",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "SHOP_01_BTN2",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "SHOP_01_BTN3",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "SHOP_01_BTN4",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "SHOP_02",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "SHOP_02",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "SHOP_02",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_addtolist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "operator_join",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "sensing_username",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_deletealloflist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_deletealloflist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "operator_equals",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "event_broadcast",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "control_if",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_insertatlist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_listcontainsitem",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "operator_contains",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_insertatlist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_insertatlist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "event_broadcast",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_lengthoflist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_lengthoflist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_addtolist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_addtolist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_addtolist",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "SAVE",
+      "first": "operator_join",
+      "blocks": 1
+    },
+    {
+      "target": "LOAD",
+      "first": "event_broadcast",
+      "blocks": 1
+    },
+    {
+      "target": "LOAD",
+      "first": "event_broadcast",
+      "blocks": 1
+    },
+    {
+      "target": "LOAD",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "SUGGESTIONS",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "SUGGESTIONS",
+      "first": "sensing_askandwait",
+      "blocks": 3
+    },
+    {
+      "target": "SUGGESTIONS",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "SUGGESTIONS",
+      "first": "motion_changexby",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_POPUP",
+      "first": "control_if",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_POPUP",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_POPUP",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_POPUP",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "xzxzxdxw",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_START",
+      "first": "data_changevariableby",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_START",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_START",
+      "first": "operator_or",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_START",
+      "first": "operator_or",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_MENU",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_MENU",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_MENU",
+      "first": "operator_or",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_MENU",
+      "first": "operator_or",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_MENU",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_ONLINE",
+      "first": "operator_equals",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_SETTINGS",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_SETTINGS",
+      "first": "operator_or",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_SETTINGS",
+      "first": "operator_or",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_S-CHANGEPAGERIGHT",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_S-CHANGEPAGERIGHT",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "CHANGELOG",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "CHANGELOG",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "CHANGELOG",
+      "first": "motion_changexby",
+      "blocks": 1
+    },
+    {
+      "target": "TUTORIAL",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "TUTORIAL",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "TUTORIAL",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "TUTORIAL",
+      "first": "motion_changexby",
+      "blocks": 1
+    },
+    {
+      "target": "FS2-CREATESHOP",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "MENU",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_REFRESH",
+      "first": "sensing_askandwait",
+      "blocks": 5
+    },
+    {
+      "target": "FS2_CREDITS",
+      "first": "sensing_askandwait",
+      "blocks": 5
+    },
+    {
+      "target": "FS2_LEVELUPFARM",
+      "first": "control_if_else",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_LEVELUPFARM",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_LEVELUPFARM",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_ADVSAVE",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "FS2_INVITE",
+      "first": "data_addtolist",
+      "blocks": 4
+    },
+    {
+      "target": "FS2_INVITE2",
+      "first": "data_addtolist",
+      "blocks": 4
+    },
+    {
+      "target": "FS2_INVITE2",
+      "first": "sensing_askandwait",
+      "blocks": 2
+    },
+    {
+      "target": "FS2_ACHIEVEMENTS",
+      "first": "sensing_askandwait",
+      "blocks": 5
+    },
+    {
+      "target": "FS2_ACHIEVEMENTS",
+      "first": "event_broadcast",
+      "blocks": 1
+    },
+    {
+      "target": "Crafting Menu",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "MARKET",
+      "first": "event_broadcast",
+      "blocks": 1
+    },
+    {
+      "target": "MARKET",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "MARKET",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "MARKET",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "MARKET",
+      "first": "operator_gt",
+      "blocks": 1
+    },
+    {
+      "target": "MARKET",
+      "first": "event_broadcast",
+      "blocks": 1
+    },
+    {
+      "target": "MARKET",
+      "first": "event_broadcast",
+      "blocks": 1
+    },
+    {
+      "target": "MARKET",
+      "first": "event_broadcast",
+      "blocks": 1
+    },
+    {
+      "target": "Achievement Popup",
+      "first": "operator_gt",
+      "blocks": 1
+    },
+    {
+      "target": "Achievement Popup",
+      "first": "control_wait_until",
+      "blocks": 7
+    },
+    {
+      "target": "BUYBTN_MARKET3",
+      "first": "data_changevariableby",
+      "blocks": 1
+    },
+    {
+      "target": "BUYBTN_CRAFTER",
+      "first": "data_changevariableby",
+      "blocks": 1
+    },
+    {
+      "target": "BUYBTN_CRAFTER2",
+      "first": "data_changevariableby",
+      "blocks": 1
+    },
+    {
+      "target": "plot switcher button2",
+      "first": "looks_show",
+      "blocks": 1
+    },
+    {
+      "target": "plot switcher button2",
+      "first": "operator_or",
+      "blocks": 1
+    },
+    {
+      "target": "plot switcher button2",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "plot switcher button2",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "plot switcher button1",
+      "first": "looks_show",
+      "blocks": 1
+    },
+    {
+      "target": "plot switcher button1",
+      "first": "data_changevariableby",
+      "blocks": 1
+    },
+    {
+      "target": "DIAMOND_SHOP",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "DIAMOND_SHOP",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "Coming soon text sign",
+      "first": "motion_changexby",
+      "blocks": 1
+    },
+    {
+      "target": "MECHANIC_SHOP",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "MECHANIC_SHOP",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "MECHANIC_SHOP",
+      "first": "control_wait",
+      "blocks": 2
+    },
+    {
+      "target": "MECHANIC_SHOP",
+      "first": "control_wait",
+      "blocks": 2
+    },
+    {
+      "target": "MECHANIC_SHOP",
+      "first": "control_if",
+      "blocks": 1
+    },
+    {
+      "target": "UPG_SHOP",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "UPG_SHOP",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "MECHANICSHOPMENU",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "FARMBOT",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "TRADE_SHOP",
+      "first": "looks_gotofrontback",
+      "blocks": 1
+    },
+    {
+      "target": "TRADE_SHOP",
+      "first": "looks_hide",
+      "blocks": 1
+    },
+    {
+      "target": "TRADEGUI",
+      "first": "looks_goforwardbackwardlayers",
+      "blocks": 1
+    },
+    {
+      "target": "TRADEGUI",
+      "first": "control_if_else",
+      "blocks": 1
+    },
+    {
+      "target": "stats",
+      "first": "data_setvariableto",
+      "blocks": 1
+    },
+    {
+      "target": "build shop buy",
+      "first": "control_if",
+      "blocks": 1
+    }
+  ],
+  "unknownOpcodes": {}
+}
